@@ -21,7 +21,7 @@
   "dependencies": {
     "@ax-hub/sdk": "^6.3.0",
     "postgres": "^3.4.5",
-    "next": "^16.0.10",
+    "next": "^16.4.5",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
     "@heroui/react": "^3.2.4",
