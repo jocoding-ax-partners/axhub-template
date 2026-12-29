@@ -1,7 +1,7 @@
 # axhub 배포용 — Next.js (next.config.ts 의 output:"standalone") 를 빌드해 node 로 서빙.
 # standalone 은 자체 server.js + 최소 node_modules 를 .next/standalone 에 담아요.
 # (public/ 은 이 템플릿에 없어 생략 — 추가하면 `COPY --from=build /app/public ./public` 줄을 더하세요.)
-# Node 메이저(20)는 Newt 앱 개발 샌드박스(app-development runner profile)와 맞춰요 — 바꾸면 둘 다 바꿔요.
+# Node 메이저는 20 이에요 — 바꾸면 아래 build·run 단계 둘 다 바꿔요.
 FROM node:20-alpine AS build
 WORKDIR /app
 COPY package*.json ./
